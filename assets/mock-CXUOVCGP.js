@@ -1,0 +1,1 @@
+import{e,r as o,d as a,m as l,f as t,g as i}from"./fixtures-Dba7dk4Z.js";import{D as r}from"./engine-C-IbaQln.js";const s={paywall:i,pricing:t,methods:l,doc:a,choice:r,resultCopy:o,altCopy:e,alt:"personalized",useSession:!0},c={...s,useSession:!1},m={...s,alt:"live",useSession:!1};export{s as default,m as live,c as personalized};

@@ -1,0 +1,1 @@
+import{j as n}from"./index-ZLBBCChp.js";import{L as r}from"./LandingPage-CeB5_NMj.js";import"./icons-CSQlMd3W.js";function m({landing:o,onNext:t}){return n.jsx(r,{content:o,onUpload:t})}export{m as default};
