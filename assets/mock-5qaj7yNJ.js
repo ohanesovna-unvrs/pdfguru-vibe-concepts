@@ -1,1 +1,0 @@
-import o from"./mock-DGtwqwsi.js";import"./fixtures-Dba7dk4Z.js";import"./engine-C-IbaQln.js";const l=e=>()=>console.log(`[compress-pdf-funnel-v2] ${e}`),s={...o,callbacks:{...o.callbacks,onEmailSubmit:l("profile created"),onEmailClose:l("email closed")}},i={...s,useSession:!1};export{s as default,i as fixed};
