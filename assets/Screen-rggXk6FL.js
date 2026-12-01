@@ -1,0 +1,1 @@
+import{j as n}from"./index-BLWIwppW.js";import{L as r}from"./LandingPage-BRwXJky6.js";import"./icons-Dp9l0IWd.js";function m({landing:o,onNext:t}){return n.jsx(r,{content:o,onUpload:t})}export{m as default};

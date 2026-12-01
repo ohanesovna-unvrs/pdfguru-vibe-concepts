@@ -1,0 +1,1 @@
+const r="pdfguru.translate-summary-choice";function e(){try{const t=window.sessionStorage.getItem(r);return t?JSON.parse(t):{}}catch{return{}}}function s(t){try{window.sessionStorage.setItem(r,JSON.stringify({...e(),...t}))}catch{}}export{e as r,s as w};

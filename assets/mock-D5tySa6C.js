@@ -1,0 +1,1 @@
+import{r as o}from"./romantyka-CoZ-CQeS.js";import{l as t}from"./funnel-CcEDOPEm.js";import{i}from"./translator-CFPTuYV8.js";const m={landing:t,doc:o,copy:i,initial:"summary"},n={...m,initial:"document"};export{m as default,n as documentSelected};

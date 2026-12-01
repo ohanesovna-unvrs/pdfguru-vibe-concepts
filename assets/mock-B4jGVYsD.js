@@ -1,0 +1,1 @@
+import{r as a}from"./romantyka-CoZ-CQeS.js";import{p as t,m as s,a as o,b as m}from"./live-DvxWYC5M.js";const l={doc:a,paywall:m,pricing:o,methods:s,status:{...t,fileName:"ya-romantyka-21114334_translated.pdf"}};export{l as default};

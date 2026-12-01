@@ -1,0 +1,1 @@
+import{r as o}from"./romantyka-CoZ-CQeS.js";import{l as t}from"./funnel-CcEDOPEm.js";import{p as a}from"./translator-CFPTuYV8.js";const r={landing:t,doc:o,copy:a,mode:"summary",fromFlow:!0,autoPlay:!0,startPercent:0},e={...r,fromFlow:!1,autoPlay:!1,startPercent:64},c={...e,mode:"document"};export{r as default,e as paused,c as pausedDocument};
