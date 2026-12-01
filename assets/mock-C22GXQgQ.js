@@ -1,0 +1,1 @@
+import l from"./mock-e-frAuL5.js";import"./fixtures-BQAAdnct.js";const o=s=>(...a)=>console.log(`[compress-pdf-analysis-funnel] ${s}`,...a),{initialFormatsOpen:t,...e}=l,i={...e,callbacks:{...l.callbacks,onSubmit:o("email submitted"),onClose:o("close email modal")}},c={...i,useSession:!1,initialEmail:"name@example",showError:!0};export{i as default,c as invalidEmail};

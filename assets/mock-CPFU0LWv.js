@@ -1,1 +1,0 @@
-import{l as a,v as l,h as i,p as n,d as r}from"./fixtures-AM0wafKh.js";const e=s=>(...o)=>console.log(`[compress-pdf-analysis-funnel] ${s}`,...o),c={doc:r,copy:n,header:i,viewer:l,levels:a,initialLevel:"high",useSession:!1,callbacks:{onLevelChange:e("level"),onCompress:e("compress"),onRestart:e("start over")}},t={...c,initialLevel:"medium"};export{c as default,t as medium};

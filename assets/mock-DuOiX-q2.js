@@ -1,1 +1,0 @@
-import{l as n,f as o,g as a,d as i}from"./fixtures-AM0wafKh.js";const l=e=>(...s)=>console.log(`[compress-pdf-analysis-funnel] ${e}`,...s),t={doc:i,copy:a,plans:o,initialPlan:"full_7d",levels:n,level:"high",useSession:!0,callbacks:{onPlanChange:l("plan"),onContinue:l("continue to payment")}},p={...t,level:"medium",useSession:!1};export{t as default,p as medium};

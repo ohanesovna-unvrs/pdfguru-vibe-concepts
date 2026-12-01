@@ -1,1 +1,0 @@
-import{v as s,h as l,r,e as t,d as i}from"./fixtures-AM0wafKh.js";const e=o=>(...a)=>console.log(`[compress-pdf-analysis-funnel] ${o}`,...a),m={doc:i,copy:t,result:r,header:l,viewer:s,callbacks:{onSubmit:e("email submitted"),onClose:e("close email gate"),onRestart:e("start over")}},c={...m,initialEmail:"name@example",showError:!0};export{m as default,c as invalidEmail};
