@@ -1,1 +1,0 @@
-const e="pdfguru.compress-pdf-analysis-funnel.v1";function n(){try{const s=window.sessionStorage.getItem(e);return s?JSON.parse(s):{}}catch{return{}}}function r(s){try{window.sessionStorage.setItem(e,JSON.stringify({...n(),...s}))}catch{}}function o(s,t){return(t?n().level:void 0)??s}export{n as r,o as s,r as w};

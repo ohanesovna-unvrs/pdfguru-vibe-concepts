@@ -1,0 +1,1 @@
+import{l as o,f as a,g as n,d as c}from"./fixtures-CagTo4ja.js";const i=e=>(...l)=>console.log(`[compress-pdf-analysis-funnel] ${e}`,...l),s={doc:c,copy:n,pricing:a,levels:o,level:"high",useSession:!0,callbacks:{onPay:i("pay")}},u={...s,level:"ultra",useSession:!1},p={...s,level:"medium",useSession:!1};export{s as default,p as medium,u as ultra};
